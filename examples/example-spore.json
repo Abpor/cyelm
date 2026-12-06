@@ -1,0 +1,28 @@
+{
+  "cyelm_version": "0.1.0.dev0",
+  "providers": {
+    "os": {
+      "data": {
+        "architecture": "x86_64",
+        "kernel": "6.12.1-example",
+        "memory_kib": 8388608,
+        "os": {
+          "id": "arch",
+          "name": "Example Linux"
+        }
+      },
+      "status": "ok"
+    },
+    "pacman": {
+      "data": {
+        "foreign": [],
+        "native": [
+          {"name": "example-package", "version": "1.2.3-1"}
+        ]
+      },
+      "status": "ok"
+    }
+  },
+  "schema_version": 1
+}
+

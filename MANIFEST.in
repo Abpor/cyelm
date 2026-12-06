@@ -1,0 +1,6 @@
+include LICENSE NOTICE README.md CHANGELOG.md CONTRIBUTING.md SECURITY.md
+recursive-include docs *.md
+recursive-include examples *.json *.txt
+include scripts/*.sh
+recursive-include src/cyelm/schemas *.json
+recursive-include tests *.py

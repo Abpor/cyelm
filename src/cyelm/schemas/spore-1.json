@@ -1,0 +1,28 @@
+{
+  "$id": "https://example.invalid/cyelm/schemas/spore-1.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "cyelm_version": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "hostname": {"type": "string"},
+    "providers": {
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "data": true,
+          "error": {"type": "string"},
+          "status": {"enum": ["ok", "unavailable", "failed", "unsupported"]},
+          "warnings": {"items": {"type": "string"}, "type": "array"}
+        },
+        "required": ["status", "data"],
+        "type": "object"
+      },
+      "type": "object"
+    },
+    "schema_version": {"const": 1}
+  },
+  "required": ["schema_version", "cyelm_version", "providers"],
+  "title": "Cyelm spore manifest schema 1",
+  "type": "object"
+}
