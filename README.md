@@ -153,5 +153,5 @@ Brief glossary: a **spore** is one manifest; a **strain** is a related sequence 
 **hypha** may describe a recovery relationship; a **colony** may describe several machines.
 Only “spore” is part of the 0.1 file format.
 
-Licensed under Apache-2.0. Published by nCrypt Labs.
+Licensed under Apache-2.0. Published by nCrypt Labs. Built by [Rob Parkes](https://robertparkes.com/).
 
